@@ -18,7 +18,7 @@ Minecraft hacked client 1.21.4 — KillAura, AutoCrystal, X-Ray, ESP, and flight
 
 ## Download
 
-[![Download v1.21.4](https://img.shields.io/badge/Download_v1.21.4-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/mchackclient)
+[![Download v1.21.4](https://img.shields.io/badge/Download_v1.21.4-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/mchackclient)
 
 > The archive password is shown on the download page.
 
